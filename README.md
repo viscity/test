@@ -24,6 +24,17 @@ Introducing a **robust API** for Telegram Music Bots that allows **audio & video
 
 ---
 
+## ✨ Features
+
+- ✅ Audio & Video Streaming Support  
+- ✅ Cookie-free & Error-free Playback  
+- ✅ API Key Based Access  
+- ✅ Flexible Rate Limits  
+- ✅ Affordable Monthly Plans  
+- ✅ Easy Integration (Python, Node.js, C++, etc.)
+
+---
+
 ## ⚡️ Getting Started [[Documentation](https://stranger-organization.gitbook.io/stranger-music-docs/local-vps-deploy)]
 
 ---
